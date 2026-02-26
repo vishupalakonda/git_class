@@ -1,5 +1,5 @@
 a=5
-b=8
+b=10
 y=a+b
 print(y)
 
